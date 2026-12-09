@@ -5,10 +5,13 @@
 To connect computers in multiple networks using Open Shortest Path First Routing Protocol and to verify the connectivity between computers.
 
 # EQUIPMENTS REQUIRED
+<img width="667" height="190" alt="image" src="https://github.com/user-attachments/assets/2739117e-5379-414e-bc8d-942f67e48b05" />
 
 # IP ASSIGNMENT
+<img width="907" height="380" alt="image" src="https://github.com/user-attachments/assets/2a466485-d0dd-4457-8eff-c8f5bd28cd05" />
 
 # NETWORK DIAGRAM
+<img width="2340" height="1379" alt="2" src="https://github.com/user-attachments/assets/bbbf105d-0cce-4174-ae80-e3537ac24bc8" />
 
 
 # PROCEDURE
@@ -24,6 +27,7 @@ STEP 11: Check the routing table in Delhi router and Chennai router using show i
 
 # OUTPUT
 
+<img width="2340" height="1314" alt="WhatsApp Image 2026-12-09 at 10 36 16 AM" src="https://github.com/user-attachments/assets/a8a4901c-f567-4d02-b6df-592550b92f51" />
 
 
 # RESULT
